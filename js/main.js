@@ -5,6 +5,29 @@
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const root = document.documentElement;
+const themeToggle = document.getElementById("theme-toggle");
+const savedTheme = (() => {
+  try { return localStorage.getItem("journey-theme"); } catch (error) { return null; }
+})();
+const initialTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+
+function setTheme(theme) {
+  root.dataset.theme = theme;
+  const isDark = theme === "dark";
+  themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+  themeToggle.querySelector(".theme-label").textContent = isDark ? "Night" : "Day";
+  themeToggle.classList.toggle("is-light", !isDark);
+  try { localStorage.setItem("journey-theme", theme); } catch (error) {}
+}
+
+setTheme(initialTheme);
+themeToggle.addEventListener("click", () => {
+  root.classList.add("theme-changing");
+  setTheme(root.dataset.theme === "dark" ? "light" : "dark");
+  window.setTimeout(() => root.classList.remove("theme-changing"), 550);
+});
+
 const menuToggle = document.getElementById("menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
 
