@@ -1,330 +1,280 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>The Journey Between — Terry</title>
-  <meta name="description" content="The visual diary and portfolio of Terry, photographer, explorer, and Common Infocomm Programme student." />
-
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script>
-    try {
-      document.documentElement.dataset.theme = localStorage.getItem("journey-theme") || "dark";
-    } catch (error) {
-      document.documentElement.dataset.theme = "dark";
-    }
-  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091522">
+  <title>Lee Jun Terry — IT &amp; Systems Engineering Portfolio</title>
+  <meta name="description" content="Lee Jun Terry's IT, software and systems engineering portfolio, including education, coursework, rail engineering experience and leadership.">
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('journey-theme')||'dark'}catch(e){}</script>
 </head>
 <body>
-
-  <!-- ============ NAVIGATION ============ -->
   <header class="site-header">
-    <nav class="nav container">
-      <a href="#" class="nav-logo" aria-label="The Journey Between home">
-        <span class="logo-mark"><img src="assets/images/railfan-logo.jpg" alt=""></span>
-        <span>The Journey Between</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#gallery">Collections</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
-        <span class="theme-track" aria-hidden="true"><span class="theme-sun">○</span><span class="theme-train">▰</span></span>
-        <span class="theme-label">Night</span>
+    <a class="brand" href="#home" aria-label="Lee Jun Terry home">
+      <img src="assets/images/rail-logo.jpg" alt="">
+      <span>LEE JUN TERRY <i>/</i> PORTFOLIO</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills &amp; Coursework</a>
+      <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <span class="sun" aria-hidden="true">☼</span><span class="toggle-knob"></span><span class="moon" aria-hidden="true">☾</span>
       </button>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
         <span></span><span></span>
       </button>
-    </nav>
-    <div class="mobile-menu" id="mobile-menu">
-      <a href="#journey">Journey</a>
-      <a href="#gallery">Collections</a>
-      <a href="#contact">Contact</a>
     </div>
   </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" inert hidden>
+    <a href="#about">About <span>01</span></a>
+    <a href="#skills">Skills &amp; Coursework <span>02</span></a>
+    <a href="#experience">Experience <span>03</span></a>
+    <a href="#leadership">Leadership <span>04</span></a>
+    <a href="#projects">Projects <span>05</span></a>
+    <a href="#contact">Contact <span>06</span></a>
+  </nav>
 
   <main>
-
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-route" aria-hidden="true"></div>
-      <div class="hero-copy">
-        <p class="eyebrow reveal">Field notes / 001</p>
-        <h1 id="hero-title" class="reveal">The Journey<br><em>Between.</em></h1>
-        <p class="hero-role reveal">Terry — 1st-Year Student in the Common Infocomm Programme</p>
-        <p class="hero-intro reveal">Passionate about photography, transport systems, technology, nature, and exploration. I capture the stories of railways, city life, landscapes, and the moments that connect them.</p>
-        <div class="hero-actions reveal">
-          <a href="#gallery" class="btn btn-primary">Explore the collections <span>↗</span></a>
-          <a href="#journey" class="text-link">Follow my route <span>↓</span></a>
+    <section class="hero" id="home" tabindex="-1">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> IT <i>+</i> SOFTWARE <i>+</i> SYSTEMS ENGINEERING <span class="eyebrow-location">SINGAPORE · TRANSIT SYSTEMS</span></p>
+        <h1>LEE JUN<br><em>TERRY</em></h1>
+        <p class="hero-role">1st-Year Infocomm Student | Aspiring IT, Software &amp; Systems Engineer</p>
+        <p class="hero-tagline">Seeking an IT or software/systems internship with strong foundations in programming, networking, and IT operations alongside hands-on SMRT and logistics experience.</p>
+        <p class="hero-context">1st-Year Diploma in Common Infocomm Programme student at Republic Polytechnic · Nitec in Rapid Transit Technology graduate</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Contact Me <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/terryleejun/" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
         </div>
+        <div class="hero-legacy"><span>Building for the real world.</span><span>INDEPENDENT THINKING. CONNECTED SYSTEMS.</span><a href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a href="#experience">View my route <span aria-hidden="true">↓</span></a></div>
       </div>
-      <figure class="hero-image reveal">
-        <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1800&q=88" alt="A person looking across a misty forest landscape">
-        <figcaption><span>35.6762° N</span><span>139.6503° E</span></figcaption>
-      </figure>
-      <div class="hero-index" aria-hidden="true">01 — 05</div>
+      <div class="hero-visual reveal" aria-label="Decorative systems network graphic">
+        <div class="telemetry-card">
+          <div class="telemetry-top"><span><i></i> PERSONAL PROFILE</span><span>LT—001</span></div>
+          <div class="route-display">
+            <svg viewBox="0 0 480 320" role="img" aria-label="Abstract route linking rail systems, software and operations">
+              <path class="route-shadow" d="M75 250V165Q75 128 112 128H195Q230 128 230 93V65Q230 30 265 30H335Q370 30 370 65V120Q370 155 405 155"/>
+              <path class="route-path" d="M75 250V165Q75 128 112 128H195Q230 128 230 93V65Q230 30 265 30H335Q370 30 370 65V120Q370 155 405 155"/>
+              <circle class="route-station" cx="75" cy="250" r="8"/><circle class="route-station" cx="230" cy="128" r="8"/><circle class="route-station" cx="370" cy="65" r="8"/><circle class="route-station active" cx="405" cy="155" r="10"/>
+            </svg>
+            <span class="station-label label-one">RAIL SYSTEMS</span><span class="station-label label-two">SOFTWARE</span><span class="station-label label-three">NEXT STOP</span>
+          </div>
+          <div class="telemetry-bottom"><span>STATUS <b><i></i> IN PROGRESS</b></span><span>LEARNING / BUILDING / REPEATING</span></div>
+        </div>
+        <span class="visual-index">FIG. 01 — PERSONAL NETWORK</span>
+      </div>
+      <div class="hero-bottom"><span>PROGRAMMING · NETWORKING · IT OPERATIONS</span><a href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="journey" class="journey section">
+    <section class="intro section" id="about" tabindex="-1">
+      <div class="section-kicker reveal"><span>01</span><span>ABOUT</span><i></i><span>THE OPERATOR</span></div>
+      <div class="intro-content">
+        <h2 class="reveal">Two disciplines.<br><em>One direction.</em></h2>
+        <div class="intro-copy reveal">
+          <p>I'm Lee Jun Terry, a Common Infocomm student at Republic Polytechnic and a graduate of Rapid Transit Technology.</p>
+          <p>My path connects software and engineering: learning how digital tools, data and networks can support the systems people rely on every day. I'm currently expanding my computing foundations while carrying forward a practical interest in rail and transit.</p>
+          <p>A software learner with a foundation in rail systems, bringing technology and transport into the same picture.</p>
+          <a class="inline-link" href="#experience">Trace my route <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="signal-strip reveal">
+        <div><span class="signal-icon">01</span><p>COMPUTING<br><strong>Learning by building</strong></p></div>
+        <div><span class="signal-icon">02</span><p>ENGINEERING<br><strong>Grounded in transit</strong></p></div>
+        <div><span class="signal-icon">03</span><p>APPROACH<br><strong>Curious, methodical, connected</strong></p></div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills" tabindex="-1">
+      <div class="section-kicker reveal"><span>02</span><span>SKILLS &amp; COURSEWORK</span><i></i><span>TOOLS, PRACTICE &amp; YEAR 1 RP</span></div>
       <div class="section-heading reveal">
-        <p class="eyebrow">My route / 2021 — now</p>
-        <h2>Stations along<br>the way.</h2>
+        <h2>My working<br><em>toolkit.</em></h2>
+        <p>Building capability across software, data, networks and visual communication.</p>
       </div>
-      <div class="route-map" aria-label="Terry's journey timeline">
-        <div class="route-line" aria-hidden="true"></div>
-        <article class="station reveal">
-          <div class="station-dot"><span>01</span></div>
-          <div class="station-card">
-            <p class="station-meta">The beginning · Discovery</p>
-            <h3>Learning to look</h3>
-            <p>Photography began as a way to remember places. Soon, noticing light, framing, and the quiet details between destinations became a habit.</p>
-          </div>
+      <h3 class="subsection-title reveal">Technical skills</h3>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-index">A / SOFTWARE</span><div class="skill-glyph" aria-hidden="true">&lt;/&gt;</div><h4>Python Programming</h4><p>Programming foundations and practical problem-solving.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">B / NETWORKS</span><div class="skill-glyph network-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h4>Cisco Networking</h4><p>Network concepts, connectivity and systems thinking.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">C / HARDWARE</span><div class="skill-glyph" aria-hidden="true">▤</div><h4>Computer Hardware</h4><p>Computer system technologies, components and operation.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">D / SECURITY</span><div class="skill-glyph" aria-hidden="true">◇</div><h4>IT Security</h4><p>IT security and management foundations.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">E / DATABASES</span><div class="skill-glyph" aria-hidden="true">▥</div><h4>Database Management</h4><p>Working with structured data and relational databases.</p><span class="skill-alias">MYSQL</span></article>
+        <article class="skill-card reveal"><span class="skill-index">F / DEVELOPMENT</span><div class="skill-glyph" aria-hidden="true">{ }</div><h4>Software Development</h4><p>Software development processes and programming practice.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">G / PRODUCTIVITY</span><div class="skill-glyph office-glyph" aria-hidden="true"><span>W</span><span>X</span><span>P</span></div><h4>Microsoft Office</h4><p>Word, Excel and PowerPoint.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">H / RAIL ENGINEERING</span><div class="skill-glyph" aria-hidden="true">╫</div><h4>Railway Infrastructure &amp; Track Maintenance</h4><p>Railway track infrastructure inspection and preventive maintenance.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">I / WORKFLOW</span><div class="skill-glyph" aria-hidden="true">⎇</div><h4>Git</h4><p>Version control for a more organised build process.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">J / VISUALS</span><div class="skill-glyph" aria-hidden="true">◇</div><h4>Inkscape</h4><p>Vector graphics for clear, considered visual communication.</p></article>
+      </div>
+      <div class="professional-skills reveal">
+        <h3 class="subsection-title">Professional skills</h3>
+        <div class="tag-list"><span>Lecturer and peer liaison</span><span>Coursework troubleshooting</span><span>Guided tours and live demonstrations</span><span>Accurate merchandise sorting and packing</span><span>Safe, organised workspace practices</span></div>
+      </div>
+      <p class="skills-note"><span class="status-dot"></span> A snapshot of my current toolkit — always learning, always improving.</p>
+
+      <div class="coursework">
+        <div class="coursework-heading reveal"><div><p class="eyebrow">REPUBLIC POLYTECHNIC</p><h3 class="subsection-title">Year 1 Common ICT Programme</h3></div><p>Year 1 modules across discipline and general studies.</p></div>
+        <div class="coursework-grid">
+          <article class="coursework-card reveal">
+            <div class="coursework-card-heading"><span>DISCIPLINE MODULES</span><span>08 MODULES</span></div>
+            <ul class="module-list">
+              <li><span>C110</span><strong>Programming Fundamentals I</strong></li>
+              <li><span>C112</span><strong>Introduction to Business Process and Automation</strong></li>
+              <li><span>C206</span><strong>Software Development Process</strong></li>
+              <li><span>C207</span><strong>Database Systems</strong></li>
+              <li><span>C210</span><strong>Programming Fundamentals II</strong></li>
+              <li><span>C227</span><strong>Computer System Technologies</strong></li>
+              <li><span>C235</span><strong>IT Security and Management</strong></li>
+              <li><span>E123</span><strong>Mathematics for Computing</strong></li>
+            </ul>
+          </article>
+          <article class="coursework-card reveal">
+            <div class="coursework-card-heading"><span>GENERAL MODULES</span><span>07 MODULES</span></div>
+            <ul class="module-list">
+              <li><span>G121</span><strong>Innovation and Practice</strong></li>
+              <li><span>G123</span><strong>Singapore, the World and I</strong></li>
+              <li><span>G124</span><strong>Effective Workplace Communication</strong></li>
+              <li><span>G125</span><strong>Critical Thinking and Problem-Solving Skills</strong></li>
+              <li><span>G131</span><strong>Designing Your Life: Personal Growth I</strong></li>
+              <li><span>G132</span><strong>Designing Your Life: Future-Ready I</strong></li>
+              <li><span>G135</span><strong>Designing Your Impact</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" tabindex="-1">
+      <div class="section-kicker reveal"><span>03</span><span>FEATURED PROJECTS</span><i></i><span>SELECTED WORK</span></div>
+      <div class="section-heading reveal">
+        <h2>Ideas in<br><em>motion.</em></h2>
+        <p>Project highlights will grow as I build and document more of my work.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-art portfolio-art" aria-hidden="true"><div class="browser-frame"><span></span><span></span><span></span><div class="mini-route"><i></i><i></i><i></i><b></b></div><div class="mini-lines"></div></div><span class="art-caption">PERSONAL NETWORK / 001</span></div>
+          <div class="project-copy"><div class="project-meta"><span>01 / DIGITAL PROFILE</span><span class="project-state"><i></i> LIVE</span></div><h4>Portfolio website</h4><p>A personal portfolio shaped around the connection between software, rail systems and clear visual storytelling.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
         </article>
-        <article class="station reveal">
-          <div class="station-dot"><span>02</span></div>
-          <div class="station-card">
-            <p class="station-meta">The detour · Exploration</p>
-            <h3>Following the tracks</h3>
-            <p>Railways, city streets, and faraway landscapes opened a wider world. Each journey became a story about systems, people, and place.</p>
-          </div>
+        <article class="project-card reveal">
+          <div class="project-art telemetry-art" aria-hidden="true"><div class="data-window"><span>TRANSIT DATA / CONCEPT</span><div class="data-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="data-readout"><b>DATA</b><b>ROUTES</b><b>INSIGHT</b></div></div><span class="art-caption">SYSTEMS / DATA / TIME</span></div>
+          <div class="project-copy"><div class="project-meta"><span>02 / CONCEPT SPACE</span><span class="project-state planned"><i></i> PLANNED</span></div><h4>Transit data explorer</h4><p>A future showcase for exploring how Python and MySQL could organise and present transport data.</p><div class="tag-list"><span>Python</span><span>MySQL</span><span>Transit</span></div></div>
         </article>
-        <article class="station reveal">
-          <div class="station-dot"><span>03</span></div>
-          <div class="station-card">
-            <p class="station-meta">The connection · Technology</p>
-            <h3>Understanding the network</h3>
-            <p>Interest in transport grew into curiosity about the technology that keeps modern cities moving—and the possibilities hidden in new systems.</p>
-          </div>
-        </article>
-        <article class="station reveal">
-          <div class="station-dot"><span>04</span></div>
-          <div class="station-card">
-            <p class="station-meta">The present · Common Infocomm Programme</p>
-            <h3>Building the next stop</h3>
-            <p>Now I am developing technical skills while continuing to explore. The programme is turning curiosity into practical tools for the journeys ahead.</p>
-          </div>
+        <article class="project-card reveal">
+          <div class="project-art network-art" aria-hidden="true"><svg viewBox="0 0 500 260"><path d="M36 193h92q34 0 34-34V91q0-34 34-34h79q34 0 34 34v75q0 34 34 34h125"/><path d="M70 230h225q32 0 32-32v-8q0-31 31-31h110"/><circle cx="36" cy="193" r="8"/><circle cx="161" cy="91" r="8"/><circle cx="299" cy="91" r="8"/><circle cx="368" cy="166" r="8"/><circle cx="434" cy="166" r="8"/></svg><span class="art-caption">NETWORK / NODES / CONNECTIONS</span></div>
+          <div class="project-copy"><div class="project-meta"><span>03 / CONCEPT SPACE</span><span class="project-state planned"><i></i> PLANNED</span></div><h4>Network topology atlas</h4><p>A future showcase pairing Cisco networking concepts with clear, visual topology diagrams.</p><div class="tag-list"><span>Cisco</span><span>Inkscape</span><span>Networks</span></div></div>
         </article>
       </div>
     </section>
 
-    <!-- ============ GALLERY ============ -->
-    <section id="gallery" class="gallery section">
-      <div class="section-heading gallery-heading reveal">
-        <div>
-          <p class="eyebrow">Visual field guide / 01—05</p>
-          <h2>Collections</h2>
+    <section class="experience section" id="experience" tabindex="-1">
+      <div class="section-kicker reveal"><span>04</span><span>EXPERIENCE &amp; EDUCATION</span><i></i><span>RAIL + SYSTEMS</span></div>
+      <div class="section-heading reveal">
+        <h2>Every stop<br><em>shapes the next.</em></h2>
+        <p>A route from rail technology into the wider world of infocomm.</p>
+      </div>
+      <div class="route-board reveal">
+        <div class="route-board-top"><span><i class="status-dot"></i> PERSONAL DEVELOPMENT LINE</span><span>SG / TRANSIT + TECHNOLOGY</span></div>
+        <div class="route-timeline">
+          <article class="route-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">EDUCATION <b>01</b></span><h3>Rapid Transit Technology</h3><p>ITE College West <span class="stop-badge">GRADUATED</span></p><small>A foundation in rail and transit systems.</small></div>
+          </article>
+          <article class="route-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">INDUSTRY ATTACHMENT <b>02</b></span><h3>SMRT Trains</h3><p>20-week attachment <span class="stop-badge">20 WEEKS</span></p><small>Industry experience with Singapore's rail operator.</small></div>
+          </article>
+          <article class="route-stop current-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">EDUCATION <b>03</b></span><h3>Common Infocomm Programme</h3><p>Republic Polytechnic <span class="stop-badge current">CURRENT</span></p><small>Growing my foundations in computing and infocomm.</small></div>
+          </article>
+          <div class="route-line" aria-hidden="true"></div>
         </div>
-        <p>A study of movement, place, and the moments found while moving through both.</p>
+        <div class="route-board-bottom"><span>ORIGIN: RAIL SYSTEMS</span><span class="route-destination"><i></i> DESTINATION: IN PROGRESS</span></div>
       </div>
 
-      <nav class="collection-nav" aria-label="Photography collections">
-        <a class="active" href="#transport" data-filter="all"><span>01</span> All journeys</a>
-        <a href="#transport" data-filter="transport"><span>02</span> City journeys</a>
-        <a href="#nature" data-filter="nature"><span>03</span> Nature</a>
-        <a href="#urban" data-filter="urban"><span>04</span> Urban</a>
-        <a href="#landscape" data-filter="landscape"><span>05</span> Landscapes</a>
-      </nav>
-
-      <div class="journey-board reveal" id="transport" data-category="transport">
-        <div class="journey-board-heading">
-          <div>
-            <p class="eyebrow">Collection 01 / City journeys</p>
-            <h3>The long way across Asia</h3>
-          </div>
-          <p>Four cities, four networks, and a route traced through metro platforms, airport rails, night buses, station halls, and waterfronts.</p>
-        </div>
-        <div class="route-map" aria-label="Map connecting Dubai, Taipei, Bangkok and Singapore">
-          <svg viewBox="0 0 1000 330" role="img" aria-label="Journey route map">
-            <path class="map-coast" d="M22 236 C155 280 242 188 330 224 S470 290 560 210 S735 145 825 180 S936 224 978 160"/>
-            <path class="animated-route" d="M120 220 C280 100, 390 250, 510 164 S735 88, 870 166"/>
-            <circle cx="120" cy="220" r="7"/><circle cx="510" cy="164" r="7"/>
-            <circle cx="870" cy="166" r="7"/>
-          </svg>
-          <a href="#dubai" class="map-stop map-dubai"><span>01</span><strong>Dubai</strong><small>25.2048° N</small></a>
-          <a href="#bangkok" class="map-stop map-bangkok"><span>02</span><strong>Bangkok</strong><small>13.7563° N</small></a>
-          <a href="#taipei" class="map-stop map-taipei"><span>03</span><strong>Taipei</strong><small>25.0330° N</small></a>
-          <a href="#singapore" class="map-stop map-singapore"><span>04</span><strong>Singapore</strong><small>1.3521° N</small></a>
+      <div class="experience-subsection">
+        <div class="subsection-heading reveal"><h3 class="subsection-title">Work experience</h3><p>Hands-on responsibilities across rail maintenance and logistics.</p></div>
+        <div class="experience-grid">
+          <article class="experience-card reveal">
+            <div class="card-topline"><span>RAIL ENGINEERING</span><span>JUN 2025 — NOV 2025</span></div>
+            <h4>SMRT <span>(Bishan Depot)</span></h4>
+            <p class="role-title">Internship · 20-week industrial attachment</p>
+            <ul><li>Railway track infrastructure inspection.</li><li>Preventive and night-shift maintenance.</li><li>Rail safety logging.</li></ul>
+          </article>
+          <article class="experience-card reveal">
+            <div class="card-topline"><span>WAREHOUSE &amp; LOGISTICS</span><span>JAN 2026 — APR 2026</span></div>
+            <h4>Nippon Express</h4>
+            <p class="role-title">Warehouse &amp; Logistics Assistant · Part-Time</p>
+            <ul><li>Accurate merchandise sorting and packing.</li><li>Carton handling.</li><li>Maintaining a safe, organized workspace.</li></ul>
+          </article>
         </div>
       </div>
 
-      <section class="destination reveal" id="dubai" data-category="transport" aria-labelledby="dubai-title">
-        <div class="destination-hero">
-          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1800&q=88" alt="Dubai skyline and highways at dusk">
-          <div class="destination-title"><p>Stop 01 · UAE</p><h3 id="dubai-title">Dubai 🇦🇪</h3></div>
-          <span class="destination-code">DXB / 25.2048° N</span>
+      <div class="education-subsection">
+        <div class="subsection-heading reveal"><h3 class="subsection-title">Education &amp; achievements</h3><p>Academic foundations in information technology and rail technology.</p></div>
+        <div class="education-grid">
+          <article class="education-card reveal">
+            <span class="education-label">DIPLOMA · CURRENT</span>
+            <h4>Republic Polytechnic</h4>
+            <p>Diploma in Common Infocomm Programme</p>
+            <div class="education-meta"><span>GPA</span><strong>3.17 / 4.00</strong></div>
+            <div class="education-meta"><span>DATES</span><strong>Apr 2026 – Apr 2028 Expected</strong></div>
+          </article>
+          <article class="education-card reveal">
+            <span class="education-label">NITEC · GRADUATED</span>
+            <h4>ITE College West</h4>
+            <p>Nitec in Rapid Transit Technology</p>
+            <div class="education-meta"><span>GPA</span><strong>3.90 / 4.00</strong></div>
+            <div class="education-meta"><span>DATES</span><strong>Jan 2024 – Feb 2026</strong></div>
+            <div class="achievement-list"><span>Outstanding Graduate Award · Jan 2026</span><span>Director's List · 2024 &amp; 2025</span></div>
+          </article>
         </div>
-        <div class="destination-content">
-          <div class="field-notes">
-            <p class="eyebrow">From the field notebook</p>
-            <blockquote>“Scale changes what feels close. Every elevated road, station, and tower turns distance into a carefully drawn line.”</blockquote>
-            <p>Dubai moves vertically. The Metro's driverless trains make the city's ambitions legible between glass towers, desert light, and airport connections.</p>
-            <ul><li>Dubai Metro &amp; Tram</li><li>Airport transit</li><li>RTA buses</li><li>Urban stations</li></ul>
-          </div>
-          <div class="destination-gallery masonry-gallery">
-            <button class="gallery-frame featured" data-lightbox data-caption="Dubai Metro arrival · Red Line"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1400&q=85" alt="Dubai city architecture beside a road"></button>
-            <button class="gallery-frame" data-lightbox data-caption="Burj Khalifa district · Afternoon"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85" alt="Dubai skyline beneath a blue sky"></button>
-            <button class="gallery-frame" data-lightbox data-caption="Coastal infrastructure · Sunset"><img src="https://images.unsplash.com/photo-1526495124232-a04e1849168c?auto=format&fit=crop&w=900&q=85" alt="Modern architecture in Dubai"></button>
-          </div>
-        </div>
-        <ol class="journey-timeline"><li><time>08:20</time><span>DXB arrival</span></li><li><time>09:40</time><span>Red Line to Marina</span></li><li><time>13:15</time><span>Street-level stations</span></li><li><time>18:50</time><span>Waterfront tram</span></li></ol>
-      </section>
-
-      <section class="destination reveal" id="taipei" data-category="transport" aria-labelledby="taipei-title">
-        <div class="destination-hero">
-          <img src="assets/images/taipei-stop-02-cover.jpeg" alt="Taipei skyline viewed from the surrounding green hills">
-          <div class="destination-title"><p>Stop 02 · Taiwan</p><h3 id="taipei-title">Taipei 🇹🇼</h3></div>
-          <span class="destination-code">TPE / 25.0330° N</span>
-        </div>
-        <div class="destination-content">
-          <div class="field-notes">
-            <p class="eyebrow">From the field notebook</p>
-            <blockquote>“The mountain weather arrives in the station reflections: green signs, rain-washed tiles, and a train arriving on time.”</blockquote>
-            <p>Taipei is intimate and layered. Metro concourses carry people under lively neighbourhoods, while buses and airport rail connect dense streets to the wider island.</p>
-            <ul><li>Taoyuan Airport MRT</li><li>Metro Taipei</li><li>City buses</li><li>Railway stations</li></ul>
-          </div>
-          <div class="destination-gallery masonry-gallery">
-            <button class="gallery-frame" data-lightbox data-caption="Metro platform · Evening"><img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=900&q=85" alt="Busy illuminated Asian city street"></button>
-            <button class="gallery-frame featured" data-lightbox data-caption="Taipei transit interchange · Blue hour"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1400&q=85" alt="Dense Taipei-style cityscape"></button>
-            <button class="gallery-frame" data-lightbox data-caption="Rain and infrastructure · Xinyi"><img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=85" alt="Asian city street at night"></button>
-          </div>
-        </div>
-        <ol class="journey-timeline"><li><time>07:10</time><span>Airport MRT</span></li><li><time>08:05</time><span>Main Station</span></li><li><time>12:30</time><span>Xinyi Line</span></li><li><time>21:10</time><span>Night bus home</span></li></ol>
-      </section>
-
-      <section class="destination reveal" id="bangkok" data-category="transport" aria-labelledby="bangkok-title">
-        <div class="destination-hero">
-          <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1800&q=88" alt="Bangkok skyline and the Chao Phraya River">
-          <div class="destination-title"><p>Stop 03 · Thailand</p><h3 id="bangkok-title">Bangkok 🇹🇭</h3></div>
-          <span class="destination-code">BKK / 13.7563° N</span>
-        </div>
-        <div class="destination-content">
-          <div class="field-notes">
-            <p class="eyebrow">From the field notebook</p>
-            <blockquote>“Above the traffic, the elevated rail moves in a second city—interchanging heat, colour, river crossings, and sound.”</blockquote>
-            <p>Bangkok rewards looking both up and across. Skytrain viaducts, river boats, colourful terminals, and buses reveal a city made of overlapping routes.</p>
-            <ul><li>BTS Skytrain</li><li>Airport Rail Link</li><li>MRT</li><li>River boats &amp; buses</li></ul>
-          </div>
-          <div class="destination-gallery masonry-gallery">
-            <button class="gallery-frame featured" data-lightbox data-caption="Sukhumvit line · Golden hour"><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1400&q=85" alt="Thai temple architecture and city skyline"></button>
-            <button class="gallery-frame" data-lightbox data-caption="Elevated interchange · Afternoon"><img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=900&q=85" alt="Bangkok temple and buildings"></button>
-            <button class="gallery-frame" data-lightbox data-caption="River connection · Evening"><img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=900&q=85" alt="Bangkok at night"></button>
-          </div>
-        </div>
-        <ol class="journey-timeline"><li><time>06:45</time><span>Airport Rail Link</span></li><li><time>08:30</time><span>BTS transfer</span></li><li><time>16:20</time><span>River pier</span></li><li><time>19:45</time><span>City bus</span></li></ol>
-      </section>
-
-      <section class="destination reveal" id="singapore" data-category="transport" aria-labelledby="singapore-title">
-        <div class="destination-hero">
-          <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1800&q=88" alt="Singapore skyline beside Marina Bay">
-          <div class="destination-title"><p>Stop 04 · Singapore</p><h3 id="singapore-title">Singapore 🇸🇬</h3></div>
-          <span class="destination-code">SIN / 1.3521° N</span>
-        </div>
-        <div class="destination-content">
-          <div class="field-notes">
-            <p class="eyebrow">From the field notebook</p>
-            <blockquote>“The network feels seamless because every pause is considered—from the platform edge to the tree line above it.”</blockquote>
-            <p>Singapore brings transit, landscape, and architecture into one precise visual system. MRT interchanges and airport links make long journeys feel effortless.</p>
-            <ul><li>SMRT &amp; SBS Transit</li><li>Changi Airport skytrain</li><li>Bus interchanges</li><li>Coastal stations</li></ul>
-          </div>
-          <div class="destination-gallery masonry-gallery">
-            <button class="gallery-frame" data-lightbox data-caption="Marina rail crossing · Morning"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=900&q=85" alt="Singapore skyline and Marina Bay"></button>
-            <button class="gallery-frame featured" data-lightbox data-caption="Gardens and transit · Afternoon"><img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac?auto=format&fit=crop&w=1400&q=85" alt="Modern Singapore architecture"></button>
-            <button class="gallery-frame" data-lightbox data-caption="Changi connection · Blue hour"><img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=900&q=85" alt="Singapore waterfront district"></button>
-          </div>
-        </div>
-        <ol class="journey-timeline"><li><time>09:00</time><span>Changi skytrain</span></li><li><time>10:15</time><span>East-West Line</span></li><li><time>14:00</time><span>Harbour interchange</span></li><li><time>20:30</time><span>Last bus</span></li></ol>
-      </section>
-
-      <article class="collection reveal" id="nature" data-category="nature">
-        <div class="collection-info">
-          <p class="eyebrow">Collection 02 / Nature</p>
-          <h3>Still horizons</h3>
-          <p>The wild places beyond the final stop, observed slowly and from unexpected angles.</p>
-          <span class="collection-count">08 frames</span>
-        </div>
-        <a href="#" class="photo-card photo-wide" aria-label="View mountain photograph">
-          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85" alt="Mountain peaks beneath cloud">
-          <span>High country · 2025</span>
-        </a>
-        <a href="#" class="photo-card photo-small" aria-label="View forest photograph">
-          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=85" alt="Sunlight through a green forest">
-          <span>Green corridor · 2024</span>
-        </a>
-      </article>
-
-      <article class="collection reveal" id="urban" data-category="urban">
-        <div class="collection-info">
-          <p class="eyebrow">Collection 03 / Urban exploration</p>
-          <h3>City observatory</h3>
-          <p>Architecture, passing faces, and the hidden patterns that reveal a city to the curious.</p>
-          <span class="collection-count">15 frames</span>
-        </div>
-        <a href="#" class="photo-card photo-small" aria-label="View city street photograph">
-          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=85" alt="Dense city buildings viewed from street level">
-          <span>Vertical city · 2025</span>
-        </a>
-        <a href="#" class="photo-card photo-tall" aria-label="View urban night photograph">
-          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85" alt="Aerial view of illuminated city streets">
-          <span>Night grid · 2024</span>
-        </a>
-      </article>
-
-      <article class="collection reveal" id="landscape" data-category="landscape">
-        <div class="collection-info">
-          <p class="eyebrow">Collection 04 / Travel & landscapes</p>
-          <h3>Somewhere further</h3>
-          <p>Postcards from roads taken, coastlines crossed, and landscapes that made time feel different.</p>
-          <span class="collection-count">10 frames</span>
-        </div>
-        <a href="#" class="photo-card photo-wide" aria-label="View coastal landscape photograph">
-          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85" alt="Person overlooking a broad landscape">
-          <span>The open road · 2025</span>
-        </a>
-        <a href="#" class="photo-card photo-small" aria-label="View lake photograph">
-          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85" alt="Mountain lake beneath a clear sky">
-          <span>Rest point · 2023</span>
-        </a>
-      </article>
-
-      <article class="projects-band reveal" data-category="projects">
-        <div>
-          <p class="eyebrow">Collection 05 / Personal projects</p>
-          <h3>Experiments between journeys.</h3>
-        </div>
-        <p>Photo essays, mapping ideas, visual studies, and small technical projects connecting interests in places and systems.</p>
-        <a href="#contact" class="round-link" aria-label="Ask about personal projects">↗</a>
-      </article>
+      </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="contact section">
-      <div class="contact-route" aria-hidden="true"></div>
-      <p class="eyebrow reveal">End of this line</p>
-      <h2 class="reveal">Where to<br><em>next?</em></h2>
-      <p class="contact-copy reveal">Have a story, a place, or an idea worth exploring? The journey is always better with a connection.</p>
-      <a class="contact-email reveal" href="mailto:hello@example.com">Start a conversation <span>↗</span></a>
+    <section class="leadership section" id="leadership" tabindex="-1">
+      <div class="section-kicker reveal"><span>05</span><span>ORGANISATIONAL &amp; LEADERSHIP</span><i></i><span>COMMUNITY</span></div>
+      <div class="section-heading reveal">
+        <h2>Taking part.<br><em>Taking the lead.</em></h2>
+        <p>Supporting classmates and helping visitors connect with rail engineering.</p>
+      </div>
+      <div class="leadership-grid">
+        <article class="leadership-card reveal">
+          <div class="card-topline"><span>ITE COLLEGE WEST</span><span>JAN 2024 — NOV 2025</span></div>
+          <span class="leadership-icon" aria-hidden="true">01</span>
+          <h4>Class Chairperson</h4>
+          <p class="role-title">Class RX2401C &amp; RX2401P</p>
+          <ul><li>Liaison between lecturers and peers.</li><li>Coursework troubleshooting support for classmates.</li></ul>
+        </article>
+        <article class="leadership-card reveal">
+          <div class="card-topline"><span>RAIL ENGINEERING HUB</span><span>FEB 2024 — NOV 2025</span></div>
+          <span class="leadership-icon" aria-hidden="true">02</span>
+          <h4>Rail Engineering Hub Ambassador</h4>
+          <p class="role-title">School visits and demonstrations</p>
+          <ul><li>Guided tours and live demonstrations for Choa Chu Kang Secondary School.</li><li>Guided tours and live demonstrations for Hua Yi Secondary School.</li></ul>
+        </article>
+      </div>
     </section>
 
+    <section class="contact section" id="contact" tabindex="-1">
+      <div class="contact-mark" aria-hidden="true">LT<span>↗</span></div>
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> THE LINE CONTINUES</p>
+        <h2>Always moving<br><em>forward.</em></h2>
+        <p>Curious about software, rail systems or what comes next? Explore the work and learning behind this portfolio.</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:26047950@myrp.edu.sg">Email me <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/terryleejun/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="contact-email"><a href="mailto:26047950@myrp.edu.sg">26047950@myrp.edu.sg</a></p>
+      </div>
+      <div class="contact-coordinate" aria-hidden="true">RAIL SYSTEMS<br>DIGITAL TOOLS</div>
+    </section>
   </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Terry</p>
-    <p>The Journey Between</p>
-    <a href="#">Back to departure ↑</a>
-  </footer>
-
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photography viewer" hidden>
-    <button class="lightbox-close" aria-label="Close image viewer">×</button>
-    <button class="lightbox-nav lightbox-prev" aria-label="Previous photograph">←</button>
-    <figure><img src="" alt=""><figcaption></figcaption></figure>
-    <button class="lightbox-nav lightbox-next" aria-label="Next photograph">→</button>
-  </div>
-
+  <footer><a class="footer-brand" href="#home">LEE JUN TERRY <span>/ PORTFOLIO</span></a><p>SOFTWARE <i>+</i> RAIL ENGINEERING</p><a href="#home">BACK TO TOP ↑</a></footer>
   <script src="js/main.js"></script>
 </body>
 </html>
