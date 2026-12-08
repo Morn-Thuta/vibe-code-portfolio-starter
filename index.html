@@ -1,136 +1,280 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- TODO: Change the title and description to your own -->
-  <title>Your Name | Portfolio</title>
-  <meta name="description" content="Personal portfolio of Your Name — student, builder, problem solver." />
-
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091522">
+  <title>Lee Jun Terry — IT &amp; Systems Engineering Portfolio</title>
+  <meta name="description" content="Lee Jun Terry's IT, software and systems engineering portfolio, including education, coursework, rail engineering experience and leadership.">
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('journey-theme')||'dark'}catch(e){}</script>
 </head>
 <body>
-
-  <!-- ============ NAVIGATION ============ -->
   <header class="site-header">
-    <nav class="nav container">
-      <a href="#" class="nav-logo">YN</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    <a class="brand" href="#home" aria-label="Lee Jun Terry home">
+      <img src="assets/images/rail-logo.jpg" alt="">
+      <span>LEE JUN TERRY <i>/</i> PORTFOLIO</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills &amp; Coursework</a>
+      <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <span class="sun" aria-hidden="true">☼</span><span class="toggle-knob"></span><span class="moon" aria-hidden="true">☾</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
   </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" inert hidden>
+    <a href="#about">About <span>01</span></a>
+    <a href="#skills">Skills &amp; Coursework <span>02</span></a>
+    <a href="#experience">Experience <span>03</span></a>
+    <a href="#leadership">Leadership <span>04</span></a>
+    <a href="#projects">Projects <span>05</span></a>
+    <a href="#contact">Contact <span>06</span></a>
+  </nav>
 
   <main>
+    <section class="hero" id="home" tabindex="-1">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> IT <i>+</i> SOFTWARE <i>+</i> SYSTEMS ENGINEERING <span class="eyebrow-location">SINGAPORE · TRANSIT SYSTEMS</span></p>
+        <h1>LEE JUN<br><em>TERRY</em></h1>
+        <p class="hero-role">1st-Year Infocomm Student | Aspiring IT, Software &amp; Systems Engineer</p>
+        <p class="hero-tagline">Seeking an IT or software/systems internship with strong foundations in programming, networking, and IT operations alongside hands-on SMRT and logistics experience.</p>
+        <p class="hero-context">1st-Year Diploma in Common Infocomm Programme student at Republic Polytechnic · Nitec in Rapid Transit Technology graduate</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Contact Me <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/terryleejun/" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-legacy"><span>Building for the real world.</span><span>INDEPENDENT THINKING. CONNECTED SYSTEMS.</span><a href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a href="#experience">View my route <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Decorative systems network graphic">
+        <div class="telemetry-card">
+          <div class="telemetry-top"><span><i></i> PERSONAL PROFILE</span><span>LT—001</span></div>
+          <div class="route-display">
+            <svg viewBox="0 0 480 320" role="img" aria-label="Abstract route linking rail systems, software and operations">
+              <path class="route-shadow" d="M75 250V165Q75 128 112 128H195Q230 128 230 93V65Q230 30 265 30H335Q370 30 370 65V120Q370 155 405 155"/>
+              <path class="route-path" d="M75 250V165Q75 128 112 128H195Q230 128 230 93V65Q230 30 265 30H335Q370 30 370 65V120Q370 155 405 155"/>
+              <circle class="route-station" cx="75" cy="250" r="8"/><circle class="route-station" cx="230" cy="128" r="8"/><circle class="route-station" cx="370" cy="65" r="8"/><circle class="route-station active" cx="405" cy="155" r="10"/>
+            </svg>
+            <span class="station-label label-one">RAIL SYSTEMS</span><span class="station-label label-two">SOFTWARE</span><span class="station-label label-three">NEXT STOP</span>
+          </div>
+          <div class="telemetry-bottom"><span>STATUS <b><i></i> IN PROGRESS</b></span><span>LEARNING / BUILDING / REPEATING</span></div>
+        </div>
+        <span class="visual-index">FIG. 01 — PERSONAL NETWORK</span>
+      </div>
+      <div class="hero-bottom"><span>PROGRAMMING · NETWORKING · IT OPERATIONS</span><a href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
+    </section>
 
-    <!-- ============ HERO ============ -->
-    <section class="hero container">
-      <p class="hero-greeting">Hi, I'm</p>
-      <!-- TODO: Put your name here -->
-      <h1 class="hero-name">Your Name</h1>
-      <!-- TODO: One line about who you are -->
-      <p class="hero-tagline">Student developer who likes building things on the web.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">See my work</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
+    <section class="intro section" id="about" tabindex="-1">
+      <div class="section-kicker reveal"><span>01</span><span>ABOUT</span><i></i><span>THE OPERATOR</span></div>
+      <div class="intro-content">
+        <h2 class="reveal">Two disciplines.<br><em>One direction.</em></h2>
+        <div class="intro-copy reveal">
+          <p>I'm Lee Jun Terry, a Common Infocomm student at Republic Polytechnic and a graduate of Rapid Transit Technology.</p>
+          <p>My path connects software and engineering: learning how digital tools, data and networks can support the systems people rely on every day. I'm currently expanding my computing foundations while carrying forward a practical interest in rail and transit.</p>
+          <p>A software learner with a foundation in rail systems, bringing technology and transport into the same picture.</p>
+          <a class="inline-link" href="#experience">Trace my route <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="signal-strip reveal">
+        <div><span class="signal-icon">01</span><p>COMPUTING<br><strong>Learning by building</strong></p></div>
+        <div><span class="signal-icon">02</span><p>ENGINEERING<br><strong>Grounded in transit</strong></p></div>
+        <div><span class="signal-icon">03</span><p>APPROACH<br><strong>Curious, methodical, connected</strong></p></div>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <!-- TODO: Replace with your own photo in assets/images/ -->
-        <img src="assets/images/profile-placeholder.svg" alt="Photo of Your Name" class="about-photo" />
-        <div>
-          <!-- TODO: Write 2–3 short paragraphs about yourself -->
-          <p>
-            I'm a student at <strong>Your School</strong> studying <strong>Your Course</strong>.
-            Write a few sentences here about what you're into, what you're learning,
-            and what kind of work you want to do.
-          </p>
-          <p>
-            Outside of class, I enjoy <em>hobby one</em>, <em>hobby two</em>, and <em>hobby three</em>.
-          </p>
+    <section class="skills section" id="skills" tabindex="-1">
+      <div class="section-kicker reveal"><span>02</span><span>SKILLS &amp; COURSEWORK</span><i></i><span>TOOLS, PRACTICE &amp; YEAR 1 RP</span></div>
+      <div class="section-heading reveal">
+        <h2>My working<br><em>toolkit.</em></h2>
+        <p>Building capability across software, data, networks and visual communication.</p>
+      </div>
+      <h3 class="subsection-title reveal">Technical skills</h3>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-index">A / SOFTWARE</span><div class="skill-glyph" aria-hidden="true">&lt;/&gt;</div><h4>Python Programming</h4><p>Programming foundations and practical problem-solving.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">B / NETWORKS</span><div class="skill-glyph network-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h4>Cisco Networking</h4><p>Network concepts, connectivity and systems thinking.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">C / HARDWARE</span><div class="skill-glyph" aria-hidden="true">▤</div><h4>Computer Hardware</h4><p>Computer system technologies, components and operation.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">D / SECURITY</span><div class="skill-glyph" aria-hidden="true">◇</div><h4>IT Security</h4><p>IT security and management foundations.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">E / DATABASES</span><div class="skill-glyph" aria-hidden="true">▥</div><h4>Database Management</h4><p>Working with structured data and relational databases.</p><span class="skill-alias">MYSQL</span></article>
+        <article class="skill-card reveal"><span class="skill-index">F / DEVELOPMENT</span><div class="skill-glyph" aria-hidden="true">{ }</div><h4>Software Development</h4><p>Software development processes and programming practice.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">G / PRODUCTIVITY</span><div class="skill-glyph office-glyph" aria-hidden="true"><span>W</span><span>X</span><span>P</span></div><h4>Microsoft Office</h4><p>Word, Excel and PowerPoint.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">H / RAIL ENGINEERING</span><div class="skill-glyph" aria-hidden="true">╫</div><h4>Railway Infrastructure &amp; Track Maintenance</h4><p>Railway track infrastructure inspection and preventive maintenance.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">I / WORKFLOW</span><div class="skill-glyph" aria-hidden="true">⎇</div><h4>Git</h4><p>Version control for a more organised build process.</p></article>
+        <article class="skill-card reveal"><span class="skill-index">J / VISUALS</span><div class="skill-glyph" aria-hidden="true">◇</div><h4>Inkscape</h4><p>Vector graphics for clear, considered visual communication.</p></article>
+      </div>
+      <div class="professional-skills reveal">
+        <h3 class="subsection-title">Professional skills</h3>
+        <div class="tag-list"><span>Lecturer and peer liaison</span><span>Coursework troubleshooting</span><span>Guided tours and live demonstrations</span><span>Accurate merchandise sorting and packing</span><span>Safe, organised workspace practices</span></div>
+      </div>
+      <p class="skills-note"><span class="status-dot"></span> A snapshot of my current toolkit — always learning, always improving.</p>
+
+      <div class="coursework">
+        <div class="coursework-heading reveal"><div><p class="eyebrow">REPUBLIC POLYTECHNIC</p><h3 class="subsection-title">Year 1 Common ICT Programme</h3></div><p>Year 1 modules across discipline and general studies.</p></div>
+        <div class="coursework-grid">
+          <article class="coursework-card reveal">
+            <div class="coursework-card-heading"><span>DISCIPLINE MODULES</span><span>08 MODULES</span></div>
+            <ul class="module-list">
+              <li><span>C110</span><strong>Programming Fundamentals I</strong></li>
+              <li><span>C112</span><strong>Introduction to Business Process and Automation</strong></li>
+              <li><span>C206</span><strong>Software Development Process</strong></li>
+              <li><span>C207</span><strong>Database Systems</strong></li>
+              <li><span>C210</span><strong>Programming Fundamentals II</strong></li>
+              <li><span>C227</span><strong>Computer System Technologies</strong></li>
+              <li><span>C235</span><strong>IT Security and Management</strong></li>
+              <li><span>E123</span><strong>Mathematics for Computing</strong></li>
+            </ul>
+          </article>
+          <article class="coursework-card reveal">
+            <div class="coursework-card-heading"><span>GENERAL MODULES</span><span>07 MODULES</span></div>
+            <ul class="module-list">
+              <li><span>G121</span><strong>Innovation and Practice</strong></li>
+              <li><span>G123</span><strong>Singapore, the World and I</strong></li>
+              <li><span>G124</span><strong>Effective Workplace Communication</strong></li>
+              <li><span>G125</span><strong>Critical Thinking and Problem-Solving Skills</strong></li>
+              <li><span>G131</span><strong>Designing Your Life: Personal Growth I</strong></li>
+              <li><span>G132</span><strong>Designing Your Life: Future-Ready I</strong></li>
+              <li><span>G135</span><strong>Designing Your Impact</strong></li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ SKILLS ============ -->
-    <section id="skills" class="section container">
-      <h2 class="section-title">Skills</h2>
-      <!-- TODO: List your real skills -->
-      <ul class="skills-list">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Git &amp; GitHub</li>
-        <li>Teamwork</li>
-      </ul>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="section container">
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
-
-        <!-- TODO: Copy this card for each project you want to show -->
-        <article class="project-card">
-          <h3>Project One</h3>
-          <p>A short description of what this project does and what you learned building it.</p>
-          <ul class="project-tags">
-            <li>HTML</li><li>CSS</li>
-          </ul>
-          <a href="#" class="project-link">View project →</a>
+    <section class="projects section" id="projects" tabindex="-1">
+      <div class="section-kicker reveal"><span>03</span><span>FEATURED PROJECTS</span><i></i><span>SELECTED WORK</span></div>
+      <div class="section-heading reveal">
+        <h2>Ideas in<br><em>motion.</em></h2>
+        <p>Project highlights will grow as I build and document more of my work.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-art portfolio-art" aria-hidden="true"><div class="browser-frame"><span></span><span></span><span></span><div class="mini-route"><i></i><i></i><i></i><b></b></div><div class="mini-lines"></div></div><span class="art-caption">PERSONAL NETWORK / 001</span></div>
+          <div class="project-copy"><div class="project-meta"><span>01 / DIGITAL PROFILE</span><span class="project-state"><i></i> LIVE</span></div><h4>Portfolio website</h4><p>A personal portfolio shaped around the connection between software, rail systems and clear visual storytelling.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
         </article>
-
-        <article class="project-card">
-          <h3>Project Two</h3>
-          <p>A short description of what this project does and what you learned building it.</p>
-          <ul class="project-tags">
-            <li>Python</li>
-          </ul>
-          <a href="#" class="project-link">View project →</a>
+        <article class="project-card reveal">
+          <div class="project-art telemetry-art" aria-hidden="true"><div class="data-window"><span>TRANSIT DATA / CONCEPT</span><div class="data-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="data-readout"><b>DATA</b><b>ROUTES</b><b>INSIGHT</b></div></div><span class="art-caption">SYSTEMS / DATA / TIME</span></div>
+          <div class="project-copy"><div class="project-meta"><span>02 / CONCEPT SPACE</span><span class="project-state planned"><i></i> PLANNED</span></div><h4>Transit data explorer</h4><p>A future showcase for exploring how Python and MySQL could organise and present transport data.</p><div class="tag-list"><span>Python</span><span>MySQL</span><span>Transit</span></div></div>
         </article>
-
-        <article class="project-card">
-          <h3>Project Three</h3>
-          <p>A short description of what this project does and what you learned building it.</p>
-          <ul class="project-tags">
-            <li>JavaScript</li>
-          </ul>
-          <a href="#" class="project-link">View project →</a>
+        <article class="project-card reveal">
+          <div class="project-art network-art" aria-hidden="true"><svg viewBox="0 0 500 260"><path d="M36 193h92q34 0 34-34V91q0-34 34-34h79q34 0 34 34v75q0 34 34 34h125"/><path d="M70 230h225q32 0 32-32v-8q0-31 31-31h110"/><circle cx="36" cy="193" r="8"/><circle cx="161" cy="91" r="8"/><circle cx="299" cy="91" r="8"/><circle cx="368" cy="166" r="8"/><circle cx="434" cy="166" r="8"/></svg><span class="art-caption">NETWORK / NODES / CONNECTIONS</span></div>
+          <div class="project-copy"><div class="project-meta"><span>03 / CONCEPT SPACE</span><span class="project-state planned"><i></i> PLANNED</span></div><h4>Network topology atlas</h4><p>A future showcase pairing Cisco networking concepts with clear, visual topology diagrams.</p><div class="tag-list"><span>Cisco</span><span>Inkscape</span><span>Networks</span></div></div>
         </article>
-
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section container">
-      <h2 class="section-title">Contact</h2>
-      <p>Want to work together or just say hi? Find me here:</p>
-      <!-- TODO: Put in your real links (delete any you don't use) -->
-      <ul class="contact-links">
-        <li><a href="mailto:you@example.com">Email</a></li>
-        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
+    <section class="experience section" id="experience" tabindex="-1">
+      <div class="section-kicker reveal"><span>04</span><span>EXPERIENCE &amp; EDUCATION</span><i></i><span>RAIL + SYSTEMS</span></div>
+      <div class="section-heading reveal">
+        <h2>Every stop<br><em>shapes the next.</em></h2>
+        <p>A route from rail technology into the wider world of infocomm.</p>
+      </div>
+      <div class="route-board reveal">
+        <div class="route-board-top"><span><i class="status-dot"></i> PERSONAL DEVELOPMENT LINE</span><span>SG / TRANSIT + TECHNOLOGY</span></div>
+        <div class="route-timeline">
+          <article class="route-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">EDUCATION <b>01</b></span><h3>Rapid Transit Technology</h3><p>ITE College West <span class="stop-badge">GRADUATED</span></p><small>A foundation in rail and transit systems.</small></div>
+          </article>
+          <article class="route-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">INDUSTRY ATTACHMENT <b>02</b></span><h3>SMRT Trains</h3><p>20-week attachment <span class="stop-badge">20 WEEKS</span></p><small>Industry experience with Singapore's rail operator.</small></div>
+          </article>
+          <article class="route-stop current-stop">
+            <span class="stop-node"><i></i></span><div class="stop-content"><span class="stop-type">EDUCATION <b>03</b></span><h3>Common Infocomm Programme</h3><p>Republic Polytechnic <span class="stop-badge current">CURRENT</span></p><small>Growing my foundations in computing and infocomm.</small></div>
+          </article>
+          <div class="route-line" aria-hidden="true"></div>
+        </div>
+        <div class="route-board-bottom"><span>ORIGIN: RAIL SYSTEMS</span><span class="route-destination"><i></i> DESTINATION: IN PROGRESS</span></div>
+      </div>
+
+      <div class="experience-subsection">
+        <div class="subsection-heading reveal"><h3 class="subsection-title">Work experience</h3><p>Hands-on responsibilities across rail maintenance and logistics.</p></div>
+        <div class="experience-grid">
+          <article class="experience-card reveal">
+            <div class="card-topline"><span>RAIL ENGINEERING</span><span>JUN 2025 — NOV 2025</span></div>
+            <h4>SMRT <span>(Bishan Depot)</span></h4>
+            <p class="role-title">Internship · 20-week industrial attachment</p>
+            <ul><li>Railway track infrastructure inspection.</li><li>Preventive and night-shift maintenance.</li><li>Rail safety logging.</li></ul>
+          </article>
+          <article class="experience-card reveal">
+            <div class="card-topline"><span>WAREHOUSE &amp; LOGISTICS</span><span>JAN 2026 — APR 2026</span></div>
+            <h4>Nippon Express</h4>
+            <p class="role-title">Warehouse &amp; Logistics Assistant · Part-Time</p>
+            <ul><li>Accurate merchandise sorting and packing.</li><li>Carton handling.</li><li>Maintaining a safe, organized workspace.</li></ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="education-subsection">
+        <div class="subsection-heading reveal"><h3 class="subsection-title">Education &amp; achievements</h3><p>Academic foundations in information technology and rail technology.</p></div>
+        <div class="education-grid">
+          <article class="education-card reveal">
+            <span class="education-label">DIPLOMA · CURRENT</span>
+            <h4>Republic Polytechnic</h4>
+            <p>Diploma in Common Infocomm Programme</p>
+            <div class="education-meta"><span>GPA</span><strong>3.17 / 4.00</strong></div>
+            <div class="education-meta"><span>DATES</span><strong>Apr 2026 – Apr 2028 Expected</strong></div>
+          </article>
+          <article class="education-card reveal">
+            <span class="education-label">NITEC · GRADUATED</span>
+            <h4>ITE College West</h4>
+            <p>Nitec in Rapid Transit Technology</p>
+            <div class="education-meta"><span>GPA</span><strong>3.90 / 4.00</strong></div>
+            <div class="education-meta"><span>DATES</span><strong>Jan 2024 – Feb 2026</strong></div>
+            <div class="achievement-list"><span>Outstanding Graduate Award · Jan 2026</span><span>Director's List · 2024 &amp; 2025</span></div>
+          </article>
+        </div>
+      </div>
     </section>
 
+    <section class="leadership section" id="leadership" tabindex="-1">
+      <div class="section-kicker reveal"><span>05</span><span>ORGANISATIONAL &amp; LEADERSHIP</span><i></i><span>COMMUNITY</span></div>
+      <div class="section-heading reveal">
+        <h2>Taking part.<br><em>Taking the lead.</em></h2>
+        <p>Supporting classmates and helping visitors connect with rail engineering.</p>
+      </div>
+      <div class="leadership-grid">
+        <article class="leadership-card reveal">
+          <div class="card-topline"><span>ITE COLLEGE WEST</span><span>JAN 2024 — NOV 2025</span></div>
+          <span class="leadership-icon" aria-hidden="true">01</span>
+          <h4>Class Chairperson</h4>
+          <p class="role-title">Class RX2401C &amp; RX2401P</p>
+          <ul><li>Liaison between lecturers and peers.</li><li>Coursework troubleshooting support for classmates.</li></ul>
+        </article>
+        <article class="leadership-card reveal">
+          <div class="card-topline"><span>RAIL ENGINEERING HUB</span><span>FEB 2024 — NOV 2025</span></div>
+          <span class="leadership-icon" aria-hidden="true">02</span>
+          <h4>Rail Engineering Hub Ambassador</h4>
+          <p class="role-title">School visits and demonstrations</p>
+          <ul><li>Guided tours and live demonstrations for Choa Chu Kang Secondary School.</li><li>Guided tours and live demonstrations for Hua Yi Secondary School.</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" tabindex="-1">
+      <div class="contact-mark" aria-hidden="true">LT<span>↗</span></div>
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> THE LINE CONTINUES</p>
+        <h2>Always moving<br><em>forward.</em></h2>
+        <p>Curious about software, rail systems or what comes next? Explore the work and learning behind this portfolio.</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:26047950@myrp.edu.sg">Email me <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/terryleejun/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="contact-email"><a href="mailto:26047950@myrp.edu.sg">26047950@myrp.edu.sg</a></p>
+      </div>
+      <div class="contact-coordinate" aria-hidden="true">RAIL SYSTEMS<br>DIGITAL TOOLS</div>
+    </section>
   </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Your Name. Built during the Vibe Code Your Portfolio workshop.</p>
-  </footer>
-
+  <footer><a class="footer-brand" href="#home">LEE JUN TERRY <span>/ PORTFOLIO</span></a><p>SOFTWARE <i>+</i> RAIL ENGINEERING</p><a href="#home">BACK TO TOP ↑</a></footer>
   <script src="js/main.js"></script>
 </body>
 </html>
